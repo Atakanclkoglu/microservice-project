@@ -1,0 +1,9 @@
+[submodule "car_rental_microservices"]
+	path = car-rental-microservices
+	url = https://github.com/Atakanclkoglu/car-rental-microservices.git
+[submodule "araba-kiralama-app"]
+	path = arac-kiralama-app
+	url = https://github.com/Atakanclkoglu/arac-kiralama-app.git
+[submodule "jenkins-setup"]
+	path = jenkins-setup-car-rental
+	url = https://github.com/Atakanclkoglu/jenkins-setup-car-rental.git
